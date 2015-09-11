@@ -11,7 +11,7 @@ default: 1
 `scoreboard-elements`  
 The scoreboard elements category is where server owners may define their own default values for their scoreboard. Text can use any of the inbuilt Replacers or placeholders provided by PlaceholderAPI if it is installed. Each element must have a unique name and can contain the following sections:  
 * `priority`  
->The priority of where to show the element. Higher values take precedence over lower values on the scoreboard. Negative values indicate the element should be displayed as a scoreboard title. A priority must be specified.
+>The priority of where to show the element. Higher values take precedence over lower values on the scoreboard. Negative values indicate the element should be displayed as a scoreboard title. A priority must be specified. You should try to pick a priority based around following [these guidelines](https://github.com/t7seven7t/ViewIt/wiki/Scoreboards#priorities).
 
 * `text`  
 >The text to display. The text section must be present for a element to be valid. A single line of text can be specified as either a string:  
