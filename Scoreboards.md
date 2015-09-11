@@ -15,6 +15,21 @@ See [ScoreboardService.class](https://github.com/t7seven7t/ViewIt/blob/master/Vi
 ## ScoreboardElement
 **NOTE:** The default implementation of ScoreboardElement makes a copy of AnimatedFrameSupplies for each player.
 
+### Priorities
+ScoreboardElement ordering is determined by their priority value. Developers are advised to think of compatibility with other plugins and choose their priority based on the following ranges:  
+* LOWEST: 0-99  
+* LOW: 100-199  
+* NORMAL: 200-299  
+* HIGH: 300-399  
+* HIGHEST: 400+  
+
+Plugins with always visible information should surrender to a lower priority so that critical information can be displayed using the higher priorities.
+
+To assist in creating priorities there is a Priority class that can be used in the following way:  
+`Priority.LOW(12)` would come after  
+`Priority.LOW(14)` which both display after  
+`Priority.HIGH(0)`
+
 ### Creation
 Default implementations of the ScoreboardElement can be created by using the `of()` methods specified in the  `ScoreboardElement` interface. Specifically:  
 * `of(plugin, priority, updateDelay, contents)`, and
